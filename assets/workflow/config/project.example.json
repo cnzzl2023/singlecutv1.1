@@ -1,0 +1,63 @@
+{
+  "project_name": "tiktok-wig-single-video-batch",
+  "seed": 13771,
+  "versions_per_video": 3,
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "video_codec": "libx264",
+    "audio_codec": "aac",
+    "crf": 18,
+    "preset": "medium",
+    "max_duration": 19.5,
+    "short_source_target": 10.0,
+    "normal_target": 15.0,
+    "preview_directory": "outputs/previews",
+    "final_directory": "outputs/final",
+    "subtitle_directory": "outputs/subtitles"
+  },
+  "editing": {
+    "hook_min": 1.0,
+    "hook_max": 3.0,
+    "segment_min": 0.6,
+    "segment_max": 4.0,
+    "min_segments": 1,
+    "max_segments": 7,
+    "max_speech_speed": 1.3,
+    "min_visual_distance": 0.12,
+    "allow_mirroring": false,
+    "cta": "Would you wear this look?"
+  },
+  "audio": {
+    "mode": "original",
+    "music_path": "",
+    "music_volume": 0.10,
+    "voiceover_audio_path": "",
+    "tts_provider": "placeholder"
+  },
+  "transcription": {
+    "provider": "manual",
+    "language": "en",
+    "whisper_model": "small.en"
+  },
+  "subtitles": {
+    "enabled": true,
+    "burn_in": true,
+    "auto_skip_if_source_bottom_text": true,
+    "font": "Arial",
+    "font_size": 11,
+    "primary_color": "&H00FFFFFF",
+    "outline_color": "&H00000000",
+    "outline_width": 1.5,
+    "shadow_depth": 0.0,
+    "margin_v": 22,
+    "margin_h": 12,
+    "max_chars_per_line": 26,
+    "bottom_text_detection": {
+      "sample_count": 10,
+      "contrast_threshold": 0.006,
+      "positive_sample_ratio": 0.1
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "reviewed": false,
+  "notes": "Replace these sample time ranges after checking the contact sheet.",
+  "shots": [
+    {"start": 0.3, "end": 4.2, "tags": ["talking-head"], "quality": 0.8},
+    {"start": 7.8, "end": 12.6, "tags": ["product-closeup", "lace"], "quality": 0.9},
+    {"start": 18.5, "end": 25.2, "tags": ["install", "process"], "quality": 0.8},
+    {"start": 31.5, "end": 37.1, "tags": ["final-look", "dynamic"], "quality": 1.0},
+    {"start": 37.1, "end": 40.5, "tags": ["before-after", "final-look"], "quality": 1.0}
+  ]
+}

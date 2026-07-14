@@ -1,0 +1,4 @@
+interface:
+  display_name: "TikTok 假发单剪"
+  short_description: "独立剪辑假发达人素材并生成可审核的 TikTok 成片"
+  default_prompt: "Use $tiktok-wig-single-cut to process each local wig creator video independently into reviewable TikTok-ready edits."

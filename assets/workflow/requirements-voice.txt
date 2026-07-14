@@ -1,0 +1,4 @@
+# Optional local standard-voice generation. Model weights are not included.
+kokoro==0.9.4
+numpy>=2.0,<3
+soundfile>=0.13,<1

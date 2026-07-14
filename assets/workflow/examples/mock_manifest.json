@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "source": {
+    "id": "mock-wig-demo",
+    "path": "/replace/with/a/real/video.mp4",
+    "filename": "mock-wig-demo.mp4",
+    "duration": 42.0,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codec": "aac"
+  },
+  "scene_changes": [3.2, 7.8, 12.6, 18.4, 25.2, 31.5, 37.1],
+  "silences": [
+    {"start": 0.0, "end": 0.3},
+    {"start": 4.2, "end": 4.7},
+    {"start": 10.0, "end": 10.5},
+    {"start": 18.0, "end": 18.5},
+    {"start": 29.0, "end": 29.5},
+    {"start": 40.5, "end": 42.0}
+  ],
+  "freezes": [],
+  "black_ranges": [],
+  "contact_sheet": "work/jobs/mock-wig-demo/contact-sheet.jpg",
+  "review_required": true
+}

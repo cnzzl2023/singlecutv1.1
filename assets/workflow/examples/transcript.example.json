@@ -1,0 +1,9 @@
+{
+  "status": "needs_review",
+  "language": "en",
+  "segments": [
+    {"start": 0.3, "end": 4.2, "text": "This wig is beginner friendly and easy to install."},
+    {"start": 10.5, "end": 18.0, "text": "The lace blends naturally when I place it on my hairline."},
+    {"start": 29.5, "end": 37.0, "text": "Here is the finished look after styling."}
+  ]
+}

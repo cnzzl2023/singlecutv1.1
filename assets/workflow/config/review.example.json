@@ -1,0 +1,12 @@
+{
+  "transcript_approved": false,
+  "claims_approved": false,
+  "hook_approved": false,
+  "voiceover_approved": false,
+  "timeline_approved": false,
+  "subtitle_safe_area_approved": false,
+  "product_color_approved": false,
+  "final_video_approved": false,
+  "reviewer": "",
+  "notes": "Preview rendering is allowed before approval. Final export requires every field above to be true."
+}
